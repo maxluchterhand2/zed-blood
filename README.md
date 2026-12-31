@@ -2,6 +2,10 @@
 
 [Blood](https://blood-lang.org) support for Zed: highlighting, brackets, indentation, outline and the `blood lsp` language server (diagnostics, hover, go to definition, symbols, folding).
 
+This is an unofficial extension. It is not made or supported by Anomaly, the makers of Blood.
+
+Find references and completion need a patched `blood` from the [`lsp-references-completion`](https://github.com/maxluchterhand2/blood/tree/lsp-references-completion) branch, set as `lsp.blood.binary.path`.
+
 ## Install
 
 1. Install Blood: see [Get started](https://github.com/anomalyco/blood#get-started).

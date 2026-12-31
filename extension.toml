@@ -4,7 +4,7 @@ description = "Blood language support: highlighting, outline, indentation, langu
 version = "0.1.0"
 schema_version = 1
 authors = ["Anomaly", "Max Luchterhand"]
-repository = "https://github.com/anomalyco/blood"
+repository = "https://github.com/maxluchterhand2/zed-blood"
 
 [grammars.blood]
 repository = "https://github.com/anomalyco/tree-sitter-blood"
